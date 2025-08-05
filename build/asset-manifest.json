@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.f1c1db81.css",
+    "main.js": "/static/js/main.2eea3197.js",
+    "static/js/641.6f6483b5.chunk.js": "/static/js/641.6f6483b5.chunk.js",
+    "static/media/gerakdua.png": "/static/media/gerakdua.b00d4da60ebd306a3faf.png",
+    "static/media/geraksatu.png": "/static/media/geraksatu.19d14a86d7e732d0ceaa.png",
+    "static/media/geraktiga.png": "/static/media/geraktiga.bf176e5110c5489bfb0a.png",
+    "index.html": "/index.html",
+    "main.f1c1db81.css.map": "/static/css/main.f1c1db81.css.map",
+    "main.2eea3197.js.map": "/static/js/main.2eea3197.js.map",
+    "641.6f6483b5.chunk.js.map": "/static/js/641.6f6483b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f1c1db81.css",
+    "static/js/main.2eea3197.js"
+  ]
+}
